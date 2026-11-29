@@ -51,14 +51,22 @@ def call_gemini(readme_text, code_text, lang, folder_name, github_url):
         for m in list_resp.json().get("models", [])
         if "generateContent" in m.get("supportedGenerationMethods", [])
     ]
-    model_name = next(
-        (m for m in supported if "flash" in m and "thinking" not in m),
-        supported[0] if supported else None,
-    )
-    if not model_name:
+
+    # Prefer text Flash models (newest first), then fall back to other Gemini models
+    skip_words = ("thinking", "tts", "image", "audio", "embedding", "robotics", "computer-use")
+    flash_models = [
+        m for m in supported
+        if "flash" in m and not any(w in m for w in skip_words)
+    ]
+    other_models = [
+        m for m in supported
+        if m not in flash_models and "gemini" in m and not any(w in m for w in skip_words)
+    ]
+    candidates = list(reversed(flash_models)) + list(reversed(other_models))
+
+    if not candidates:
         raise RuntimeError("No supported Gemini model found for this API key.")
-    print(f"Using Gemini model: {model_name}")
-    url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={api_key}"
+
     prompt = f"""You are creating social media content for a 365-Day LeetCode Challenge (@java.codehub).
 Read the README and {lang} solution below, and return ONLY valid JSON with these exact keys:
 {{
@@ -94,10 +102,19 @@ CODE ({lang}):
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"},
     }
-    resp = requests.post(url, json=payload, timeout=60)
-    resp.raise_for_status()
-    raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(raw_text)
+
+    last_error = None
+    for model_name in candidates:
+        url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={api_key}"
+        print(f"Trying Gemini model: {model_name}")
+        resp = requests.post(url, json=payload, timeout=60)
+        if resp.status_code == 200:
+            raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
+            return json.loads(raw_text)
+        print(f"Model {model_name} failed ({resp.status_code}): {resp.text[:200]}")
+        last_error = resp
+
+    last_error.raise_for_status()
 
 
 def highlight_code(code_text, lang):
