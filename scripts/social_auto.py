@@ -107,14 +107,18 @@ CODE ({lang}):
     for model_name in candidates:
         url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={api_key}"
         print(f"Trying Gemini model: {model_name}")
-        resp = requests.post(url, json=payload, timeout=60)
-        if resp.status_code == 200:
-            raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(raw_text)
-        print(f"Model {model_name} failed ({resp.status_code}): {resp.text[:200]}")
-        last_error = resp
+        try:
+            resp = requests.post(url, json=payload, timeout=90)
+            if resp.status_code == 200:
+                raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(raw_text)
+            print(f"Model {model_name} failed ({resp.status_code}): {resp.text[:200]}")
+            last_error = RuntimeError(f"{resp.status_code}: {resp.text[:200]}")
+        except Exception as e:
+            print(f"Model {model_name} errored: {e}")
+            last_error = e
 
-    last_error.raise_for_status()
+    raise last_error
 
 
 def highlight_code(code_text, lang):
