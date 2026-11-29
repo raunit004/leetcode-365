@@ -41,7 +41,24 @@ def call_gemini(readme_text, code_text, lang, folder_name, github_url):
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY is missing.")
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+    list_resp = requests.get(
+        f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}",
+        timeout=30,
+    )
+    list_resp.raise_for_status()
+    supported = [
+        m["name"]
+        for m in list_resp.json().get("models", [])
+        if "generateContent" in m.get("supportedGenerationMethods", [])
+    ]
+    model_name = next(
+        (m for m in supported if "flash" in m and "thinking" not in m),
+        supported[0] if supported else None,
+    )
+    if not model_name:
+        raise RuntimeError("No supported Gemini model found for this API key.")
+    print(f"Using Gemini model: {model_name}")
+    url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={api_key}"
     prompt = f"""You are creating social media content for a 365-Day LeetCode Challenge (@java.codehub).
 Read the README and {lang} solution below, and return ONLY valid JSON with these exact keys:
 {{
