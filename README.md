@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-87%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-87%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-88%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-88%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -15,8 +15,8 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | :--- | :--- |
 | 🟢 **Easy** | 35 |
 | 🟡 **Medium** | 42 |
-| 🔴 **Hard** | 10 |
-| 🎯 **Total Solved** | 87 / 365 |
+| 🔴 **Hard** | 11 |
+| 🎯 **Total Solved** | 88 / 365 |
 
 ---
 
@@ -111,4 +111,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 085 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | Database | `Easy` | $O(N + M)$ | $O(M)$ | [SQL](solutions/day-085-employee-bonus/Solution.sql) |
 | 086 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Database | `Easy` | $O(N)$ | $O(1)$ | [SQL](solutions/day-086-find-customer-referee/Solution.sql) |
 | 087 | [Customer Placing the Largest Number of Orders](https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/) | Database | `Easy` | $O(N \log N)$ | $O(N)$ | [SQL](solutions/day-087-customer-placing-the-largest-number-of-orders/Solution.sql) |
+| 088 | [N-Queens](https://leetcode.com/problems/n-queens/) | Array, Backtracking | `Hard` | $O(N!)$ | $O(N^2)$ | [Java](solutions/day-088-n-queens/Solution.java) |
 <!-- TRACKER_TABLE_END -->
