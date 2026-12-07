@@ -2,8 +2,8 @@ name: Daily LeetCode Auto Release
 
 on:
   schedule:
-    # 00:18 UTC = 05:48 AM IST everyday
-    - cron: '18 0 * * *'
+    # 01:37 UTC = 07:07 AM IST everyday
+    - cron: '37 1 * * *'
   workflow_dispatch: # Allows manual run anytime from GitHub Actions tab
 
 permissions:
@@ -45,8 +45,8 @@ jobs:
           if [ -f .commit_msg ]; then
             COMMIT_MSG=$(cat .commit_msg)
             rm .commit_msg
-            git config --global user.name "github-actions[bot]"
-            git config --global user.email "github-actions[bot]@users.noreply.github.com"
+            git config --global user.name "Raunit Raj"
+            git config --global user.email "122046598+raunit004@users.noreply.github.com"
             git add solutions/ README.md queue/
             git commit -m "$COMMIT_MSG"
             git push origin main
