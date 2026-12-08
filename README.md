@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-91%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-91%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-92%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-92%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -15,8 +15,8 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | :--- | :--- |
 | 🟢 **Easy** | 35 |
 | 🟡 **Medium** | 42 |
-| 🔴 **Hard** | 14 |
-| 🎯 **Total Solved** | 91 / 365 |
+| 🔴 **Hard** | 15 |
+| 🎯 **Total Solved** | 92 / 365 |
 
 ---
 
@@ -115,4 +115,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 089 | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Backtracking | `Hard` | $O(N!)$ | $O(N)$ | [Java](solutions/day-089-n-queens-ii/Solution.java) |
 | 090 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | Math, Recursion | `Hard` | $O(N^2)$ | $O(N)$ | [Java](solutions/day-090-permutation-sequence/Solution.java) |
 | 091 | [Valid Number](https://leetcode.com/problems/valid-number/) | String | `Hard` | $O(N)$ | $O(1)$ | [Java](solutions/day-091-valid-number/Solution.java) |
+| 092 | [Text Justification](https://leetcode.com/problems/text-justification/) | Array, String, Simulation | `Hard` | $O(N)$ | $O(W)$ | [Java](solutions/day-092-text-justification/Solution.java) |
 <!-- TRACKER_TABLE_END -->
