@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-95%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-95%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-96%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-96%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -14,9 +14,9 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | Metric | Count |
 | :--- | :--- |
 | 🟢 **Easy** | 35 |
-| 🟡 **Medium** | 45 |
+| 🟡 **Medium** | 46 |
 | 🔴 **Hard** | 15 |
-| 🎯 **Total Solved** | 95 / 365 |
+| 🎯 **Total Solved** | 96 / 365 |
 
 ---
 
@@ -119,4 +119,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 093 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | String, Stack | `Medium` | $O(N)$ | $O(N)$ | [Java](solutions/day-093-simplify-path/Solution.java) |
 | 094 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | String, Dynamic Programming | `Medium` | $O(M \cdot N)$ | $O(N)$ | [Java](solutions/day-094-edit-distance/Solution.java) |
 | 095 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Array, Hash Table, Matrix | `Medium` | $O(M \cdot N)$ | $O(1)$ | [Java](solutions/day-095-set-matrix-zeroes/Solution.java) |
+| 096 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Array, Binary Search, Matrix | `Medium` | $O(\log(M \cdot N))$ | $O(1)$ | [Java](solutions/day-096-search-a-2d-matrix/Solution.java) |
 <!-- TRACKER_TABLE_END -->
