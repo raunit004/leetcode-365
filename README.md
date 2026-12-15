@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-98%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-98%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-99%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-99%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -14,9 +14,9 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | Metric | Count |
 | :--- | :--- |
 | 🟢 **Easy** | 35 |
-| 🟡 **Medium** | 47 |
+| 🟡 **Medium** | 48 |
 | 🔴 **Hard** | 16 |
-| 🎯 **Total Solved** | 98 / 365 |
+| 🎯 **Total Solved** | 99 / 365 |
 
 ---
 
@@ -122,4 +122,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 096 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Array, Binary Search, Matrix | `Medium` | $O(\log(M \cdot N))$ | $O(1)$ | [Java](solutions/day-096-search-a-2d-matrix/Solution.java) |
 | 097 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Array, Two Pointers, Sorting | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-097-sort-colors/Solution.java) |
 | 098 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hash Table, String, Sliding Window | `Hard` | $O(M + N)$ | $O(1)$ | [Java](solutions/day-098-minimum-window-substring/Solution.java) |
+| 099 | [Combinations](https://leetcode.com/problems/combinations/) | Backtracking | `Medium` | $O(k \cdot \binom{n}{k})$ | $O(k)$ | [Java](solutions/day-099-combinations/Solution.java) |
 <!-- TRACKER_TABLE_END -->
