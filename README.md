@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-101%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-101%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-102%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-102%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -14,9 +14,9 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | Metric | Count |
 | :--- | :--- |
 | 🟢 **Easy** | 35 |
-| 🟡 **Medium** | 50 |
+| 🟡 **Medium** | 51 |
 | 🔴 **Hard** | 16 |
-| 🎯 **Total Solved** | 101 / 365 |
+| 🎯 **Total Solved** | 102 / 365 |
 
 ---
 
@@ -125,4 +125,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 099 | [Combinations](https://leetcode.com/problems/combinations/) | Backtracking | `Medium` | $O(k \cdot \binom{n}{k})$ | $O(k)$ | [Java](solutions/day-099-combinations/Solution.java) |
 | 100 | [Subsets](https://leetcode.com/problems/subsets/) | Array, Backtracking, Bit Manipulation | `Medium` | $O(N \cdot 2^N)$ | $O(N)$ | [Java](solutions/day-100-subsets/Solution.java) |
 | 101 | [Word Search](https://leetcode.com/problems/word-search/) | Array, String, Backtracking, Matrix | `Medium` | $O(M \cdot N \cdot 3^L)$ | $O(L)$ | [Java](solutions/day-101-word-search/Solution.java) |
+| 102 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Array, Two Pointers | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-102-remove-duplicates-from-sorted-array-ii/Solution.java) |
 <!-- TRACKER_TABLE_END -->
