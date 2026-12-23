@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-106%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-106%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-107%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-107%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -14,9 +14,9 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | Metric | Count |
 | :--- | :--- |
 | 🟢 **Easy** | 35 |
-| 🟡 **Medium** | 53 |
+| 🟡 **Medium** | 54 |
 | 🔴 **Hard** | 18 |
-| 🎯 **Total Solved** | 106 / 365 |
+| 🎯 **Total Solved** | 107 / 365 |
 
 ---
 
@@ -130,4 +130,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 104 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Linked List, Two Pointers | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-104-remove-duplicates-from-sorted-list-ii/Solution.java) |
 | 105 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Array, Stack, Monotonic Stack | `Hard` | $O(N)$ | $O(N)$ | [Java](solutions/day-105-largest-rectangle-in-histogram/Solution.java) |
 | 106 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Array, Dynamic Programming, Stack, Matrix, Monotonic Stack | `Hard` | $O(R \cdot C)$ | $O(C)$ | [Java](solutions/day-106-maximal-rectangle/Solution.java) |
+| 107 | [Partition List](https://leetcode.com/problems/partition-list/) | Linked List, Two Pointers | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-107-partition-list/Solution.java) |
 <!-- TRACKER_TABLE_END -->
