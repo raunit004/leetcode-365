@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-108%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-108%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-109%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-109%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -14,9 +14,9 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | Metric | Count |
 | :--- | :--- |
 | 🟢 **Easy** | 35 |
-| 🟡 **Medium** | 54 |
+| 🟡 **Medium** | 55 |
 | 🔴 **Hard** | 19 |
-| 🎯 **Total Solved** | 108 / 365 |
+| 🎯 **Total Solved** | 109 / 365 |
 
 ---
 
@@ -132,4 +132,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 106 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Array, Dynamic Programming, Stack, Matrix, Monotonic Stack | `Hard` | $O(R \cdot C)$ | $O(C)$ | [Java](solutions/day-106-maximal-rectangle/Solution.java) |
 | 107 | [Partition List](https://leetcode.com/problems/partition-list/) | Linked List, Two Pointers | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-107-partition-list/Solution.java) |
 | 108 | [Scramble String](https://leetcode.com/problems/scramble-string/) | String, Dynamic Programming | `Hard` | $O(N^4)$ | $O(N^3)$ | [Java](solutions/day-108-scramble-string/Solution.java) |
+| 109 | [Gray Code](https://leetcode.com/problems/gray-code/) | Math, Backtracking, Bit Manipulation | `Medium` | $O(2^n)$ | $O(1)$ | [Java](solutions/day-109-gray-code/Solution.java) |
 <!-- TRACKER_TABLE_END -->
