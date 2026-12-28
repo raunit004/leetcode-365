@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-111%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-111%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-112%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-112%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -14,9 +14,9 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | Metric | Count |
 | :--- | :--- |
 | 🟢 **Easy** | 35 |
-| 🟡 **Medium** | 57 |
+| 🟡 **Medium** | 58 |
 | 🔴 **Hard** | 19 |
-| 🎯 **Total Solved** | 111 / 365 |
+| 🎯 **Total Solved** | 112 / 365 |
 
 ---
 
@@ -135,4 +135,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 109 | [Gray Code](https://leetcode.com/problems/gray-code/) | Math, Backtracking, Bit Manipulation | `Medium` | $O(2^n)$ | $O(1)$ | [Java](solutions/day-109-gray-code/Solution.java) |
 | 110 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Array, Backtracking, Bit Manipulation | `Medium` | $O(N \cdot 2^N)$ | $O(N)$ | [Java](solutions/day-110-subsets-ii/Solution.java) |
 | 111 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | String, Dynamic Programming | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-111-decode-ways/Solution.java) |
+| 112 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Linked List | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-112-reverse-linked-list-ii/Solution.java) |
 <!-- TRACKER_TABLE_END -->
