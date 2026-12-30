@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-113%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-113%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-114%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-114%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -13,10 +13,10 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 
 | Metric | Count |
 | :--- | :--- |
-| 🟢 **Easy** | 35 |
+| 🟢 **Easy** | 36 |
 | 🟡 **Medium** | 59 |
 | 🔴 **Hard** | 19 |
-| 🎯 **Total Solved** | 113 / 365 |
+| 🎯 **Total Solved** | 114 / 365 |
 
 ---
 
@@ -137,4 +137,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 111 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | String, Dynamic Programming | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-111-decode-ways/Solution.java) |
 | 112 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Linked List | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-112-reverse-linked-list-ii/Solution.java) |
 | 113 | [Restore IP Addresses](https://leetcode.com/problems/restore-ip-addresses/) | String, Backtracking | `Medium` | $O(1)$ | $O(1)$ | [Java](solutions/day-113-restore-ip-addresses/Solution.java) |
+| 114 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Tree, Depth-First Search, Binary Tree | `Easy` | $O(N)$ | $O(H)$ | [Java](solutions/day-114-binary-tree-inorder-traversal/Solution.java) |
 <!-- TRACKER_TABLE_END -->
