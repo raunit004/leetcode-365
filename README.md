@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-114%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-114%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-115%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-115%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -14,9 +14,9 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | Metric | Count |
 | :--- | :--- |
 | 🟢 **Easy** | 36 |
-| 🟡 **Medium** | 59 |
+| 🟡 **Medium** | 60 |
 | 🔴 **Hard** | 19 |
-| 🎯 **Total Solved** | 114 / 365 |
+| 🎯 **Total Solved** | 115 / 365 |
 
 ---
 
@@ -138,4 +138,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 112 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Linked List | `Medium` | $O(N)$ | $O(1)$ | [Java](solutions/day-112-reverse-linked-list-ii/Solution.java) |
 | 113 | [Restore IP Addresses](https://leetcode.com/problems/restore-ip-addresses/) | String, Backtracking | `Medium` | $O(1)$ | $O(1)$ | [Java](solutions/day-113-restore-ip-addresses/Solution.java) |
 | 114 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Tree, Depth-First Search, Binary Tree | `Easy` | $O(N)$ | $O(H)$ | [Java](solutions/day-114-binary-tree-inorder-traversal/Solution.java) |
+| 115 | [Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/) | Dynamic Programming, Backtracking, Tree, Binary Search Tree | `Medium` | $O(n \cdot C_n)$ | $O(n \cdot C_n)$ | [Java](solutions/day-115-unique-binary-search-trees-ii/Solution.java) |
 <!-- TRACKER_TABLE_END -->
