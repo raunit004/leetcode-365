@@ -2,8 +2,8 @@
 
 A dedicated engineering initiative to solve, analyze, and document one Data Structures & Algorithms problem every day for 365 consecutive days.
 
-![Days Completed](https://img.shields.io/badge/Days%20Completed-116%2F365-blue?style=for-the-badge)
-![Current Streak](https://img.shields.io/badge/Current%20Streak-116%20Days-brightgreen?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-117%2F365-blue?style=for-the-badge)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-117%20Days-brightgreen?style=for-the-badge)
 ![Primary Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -14,9 +14,9 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | Metric | Count |
 | :--- | :--- |
 | 🟢 **Easy** | 36 |
-| 🟡 **Medium** | 61 |
+| 🟡 **Medium** | 62 |
 | 🔴 **Hard** | 19 |
-| 🎯 **Total Solved** | 116 / 365 |
+| 🎯 **Total Solved** | 117 / 365 |
 
 ---
 
@@ -140,4 +140,5 @@ A dedicated engineering initiative to solve, analyze, and document one Data Stru
 | 114 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Tree, Depth-First Search, Binary Tree | `Easy` | $O(N)$ | $O(H)$ | [Java](solutions/day-114-binary-tree-inorder-traversal/Solution.java) |
 | 115 | [Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/) | Dynamic Programming, Backtracking, Tree, Binary Search Tree | `Medium` | $O(n \cdot C_n)$ | $O(n \cdot C_n)$ | [Java](solutions/day-115-unique-binary-search-trees-ii/Solution.java) |
 | 116 | [Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/) | Math, Dynamic Programming, Tree, Binary Search Tree | `Medium` | $O(N^2)$ | $O(N)$ | [Java](solutions/day-116-unique-binary-search-trees/Solution.java) |
+| 117 | [Interleaving String](https://leetcode.com/problems/interleaving-string/) | String, Dynamic Programming | `Medium` | $O(M \cdot N)$ | $O(N)$ | [Java](solutions/day-117-interleaving-string/Solution.java) |
 <!-- TRACKER_TABLE_END -->
